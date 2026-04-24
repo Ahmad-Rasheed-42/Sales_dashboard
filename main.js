@@ -20,7 +20,7 @@ const margin = { top: 20, right: 30, bottom: 50, left: 60 };
 // Init function
 async function init() {
   try {
-    const data = await d3.csv('/Global_Superstore2.csv');
+    const data = await d3.csv('./Global_Superstore2.csv');
     
     // Parse numeric fields and dates
     const parseDate = d3.timeParse("%d-%m-%Y"); // typical for superstore, or auto parse
