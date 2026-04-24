@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Superstore Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/Sales_dashboard/assets/index-B2K5d32O.js"></script>
+    <link rel="stylesheet" crossorigin href="/Sales_dashboard/assets/index-SBtfFsE4.css">
+  </head>
+  <body>
+    <div id="app">
+      <header class="glass-panel">
+        <h1>Global Superstore Dashboard</h1>
+        <p>Interactive Visualization of Sales, Profit, and Orders (Assignment 3)</p>
+      </header>
+
+      <div class="controls glass-panel">
+        <div class="control-group">
+          <label for="year-select">Filter by Year:</label>
+          <select id="year-select">
+            <option value="All">All Years</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="category-select">Filter by Category:</label>
+          <select id="category-select">
+            <option value="All">All Categories</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label>Encode Scatter Radius By:</label>
+          <div class="radio-group">
+            <input type="radio" id="enc-quantity" name="encode" value="Quantity" checked>
+            <label for="enc-quantity">Quantity</label>
+            <input type="radio" id="enc-discount" name="encode" value="Discount">
+            <label for="enc-discount">Discount</label>
+          </div>
+        </div>
+        <div class="control-group">
+          <button id="sort-btn">Reconfigure: Sort Bar Chart</button>
+        </div>
+        <div class="control-group">
+          <button id="abstract-btn">Abstract: Toggle Summary View</button>
+        </div>
+      </div>
+
+      <div id="summary-view" class="glass-panel hidden">
+        <div class="kpi">
+          <h3>Total Sales</h3>
+          <p id="kpi-sales">$0</p>
+        </div>
+        <div class="kpi">
+          <h3>Total Profit</h3>
+          <p id="kpi-profit">$0</p>
+        </div>
+        <div class="kpi">
+          <h3>Total Orders</h3>
+          <p id="kpi-orders">0</p>
+        </div>
+      </div>
+
+      <div class="charts-container">
+        <div class="chart-wrapper glass-panel" id="scatter-wrapper">
+          <h2>Sales vs Profit by Sub-Category</h2>
+          <div id="scatter-plot"></div>
+        </div>
+        <div class="chart-wrapper glass-panel" id="bar-wrapper">
+          <h2>Total Sales by Sub-Category</h2>
+          <div id="bar-chart"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div id="tooltip" class="glass-tooltip hidden"></div>
+
+  </body>
+</html>
