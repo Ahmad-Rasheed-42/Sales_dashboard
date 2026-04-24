@@ -10,7 +10,7 @@ def create_pdf(filename):
     c.setFont("Helvetica", 12)
     
     # Details
-    c.drawString(100, 650, "Name: Amy Su")
+    c.drawString(100, 650, "Name: Ahmad Rasheed")
     c.drawString(100, 630, "Student ID: 2023362")
     
     # Dataset Description
@@ -21,11 +21,11 @@ def create_pdf(filename):
     
     # GitHub Pages Link
     c.drawString(100, 490, "GitHub Pages Deployment URL:")
-    c.drawString(120, 470, "https://amysu.github.io/DS351-Assignment-3") # Placeholder
+    c.drawString(120, 470, "https://Ahmad-Rasheed-42.github.io/Sales_dashboard")
     
     # GitHub Repo Link
     c.drawString(100, 430, "GitHub Repository URL:")
-    c.drawString(120, 410, "https://github.com/amysu/DS351-Assignment-3") # Placeholder
+    c.drawString(120, 410, "https://github.com/Ahmad-Rasheed-42/Sales_dashboard")
     
     c.save()
 
